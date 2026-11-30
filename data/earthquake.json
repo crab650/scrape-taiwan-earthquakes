@@ -1,5 +1,58 @@
 [
   {
+    "id": "S20261130080904",
+    "type": "小區域",
+    "report_content": "11/30-08:09宜蘭縣五結鄉發生規模3.9有感地震，最大震度宜蘭縣牛鬥2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026113008090439_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026113008090439",
+    "origin_time": "2026-11-30T08:09:04+08:00",
+    "depth": 80.5,
+    "magnitude": 3.9,
+    "epicenter": {
+      "location": "宜蘭縣政府東南方  3.7  公里 (位於宜蘭縣五結鄉)",
+      "latitude": 24.7,
+      "longitude": 121.79
+    },
+    "shaking_areas": [
+      {
+        "area_name": "宜蘭縣",
+        "intensity": "2級",
+        "area_desc": "宜蘭縣地區"
+      },
+      {
+        "area_name": "宜蘭縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "新北市",
+        "intensity": "1級",
+        "area_desc": "新北市地區"
+      },
+      {
+        "area_name": "臺北市",
+        "intensity": "1級",
+        "area_desc": "臺北市地區"
+      },
+      {
+        "area_name": "桃園市",
+        "intensity": "1級",
+        "area_desc": "桃園市地區"
+      },
+      {
+        "area_name": "新竹縣",
+        "intensity": "1級",
+        "area_desc": "新竹縣地區"
+      },
+      {
+        "area_name": "新北市、臺北市、桃園市、新竹縣",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261126172453",
     "type": "小區域",
     "report_content": "11/26-17:24花蓮縣秀林鄉發生規模3.1有感地震，最大震度花蓮縣和平、宜蘭縣南澳2級。",
@@ -734,44 +787,6 @@
       }
     ],
     "max_intensity": "1級"
-  },
-  {
-    "id": "S20261111032127",
-    "type": "小區域",
-    "report_content": "11/11-03:21花蓮縣秀林鄉發生規模3.4有感地震，最大震度花蓮縣銅門2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026111103212734_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026111103212734",
-    "origin_time": "2026-11-11T03:21:27+08:00",
-    "depth": 21.2,
-    "magnitude": 3.4,
-    "epicenter": {
-      "location": "花蓮縣政府西南西方  20.3  公里 (位於花蓮縣秀林鄉)",
-      "latitude": 23.9,
-      "longitude": 121.45
-    },
-    "shaking_areas": [
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      },
-      {
-        "area_name": "南投縣",
-        "intensity": "1級",
-        "area_desc": "南投縣地區"
-      },
-      {
-        "area_name": "南投縣",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
   },
   {
     "id": "115079",

@@ -1,7 +1,18 @@
 {
   "county": "新竹縣",
-  "updated_at": "2026-11-30 07:35:21",
+  "updated_at": "2026-11-30 08:35:18",
   "earthquakes": [
+    {
+      "id": "S20261130080904",
+      "type": "小區域",
+      "origin_time": "2026-11-30T08:09:04+08:00",
+      "magnitude": 3.9,
+      "depth": 80.5,
+      "epicenter": "宜蘭縣政府東南方  3.7  公里 (位於宜蘭縣五結鄉)",
+      "local_intensity": "1級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026113008090439_H.png"
+    },
     {
       "id": "S20261124150123",
       "type": "小區域",
