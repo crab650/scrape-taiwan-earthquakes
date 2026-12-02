@@ -1,7 +1,18 @@
 {
   "county": "南投縣",
-  "updated_at": "2026-12-02 12:35:16",
+  "updated_at": "2026-12-02 14:35:36",
   "earthquakes": [
+    {
+      "id": "115082",
+      "type": "顯著有感",
+      "origin_time": "2026-12-02T12:32:19+08:00",
+      "magnitude": 4.5,
+      "depth": 15.9,
+      "epicenter": "宜蘭縣政府南南東方  38.8  公里 (位於臺灣東部海域)",
+      "local_intensity": "1級",
+      "max_intensity": "4級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026120212321945082_H.png"
+    },
     {
       "id": "115081",
       "type": "顯著有感",
@@ -540,17 +551,6 @@
       "local_intensity": "2級",
       "max_intensity": "2級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202608/2026080901101238_H.png"
-    },
-    {
-      "id": "115053",
-      "type": "顯著有感",
-      "origin_time": "2026-07-31T00:58:36+08:00",
-      "magnitude": 4.7,
-      "depth": 20.2,
-      "epicenter": "臺東縣政府北北東方  44.1  公里 (位於臺東縣成功鎮)",
-      "local_intensity": "1級",
-      "max_intensity": "4級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202607/2026073100583647053_H.png"
     }
   ]
 }
