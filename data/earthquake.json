@@ -1,5 +1,43 @@
 [
   {
+    "id": "S20261204153406",
+    "type": "小區域",
+    "report_content": "12/04-15:34花蓮縣秀林鄉發生規模3.4有感地震，最大震度花蓮縣西林2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026120415340634_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026120415340634",
+    "origin_time": "2026-12-04T15:34:06+08:00",
+    "depth": 17.0,
+    "magnitude": 3.4,
+    "epicenter": {
+      "location": "花蓮縣政府西南方  26.2  公里 (位於花蓮縣秀林鄉)",
+      "latitude": 23.83,
+      "longitude": 121.43
+    },
+    "shaking_areas": [
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "花蓮縣地區"
+      },
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "南投縣",
+        "intensity": "1級",
+        "area_desc": "南投縣地區"
+      },
+      {
+        "area_name": "南投縣",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261203021600",
     "type": "小區域",
     "report_content": "12/03-02:16花蓮縣近海發生規模3.9有感地震，最大震度花蓮縣太魯閣2級。",
@@ -867,34 +905,6 @@
       }
     ],
     "max_intensity": "3級"
-  },
-  {
-    "id": "S20261113025437",
-    "type": "小區域",
-    "report_content": "11/13-02:54花蓮縣秀林鄉發生規模3.1有感地震，最大震度花蓮縣秀林、花蓮縣花蓮市2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026111302543731_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026111302543731",
-    "origin_time": "2026-11-13T02:54:37+08:00",
-    "depth": 6.5,
-    "magnitude": 3.1,
-    "epicenter": {
-      "location": "花蓮縣政府北北西方  6.5  公里 (位於花蓮縣秀林鄉)",
-      "latitude": 24.05,
-      "longitude": 121.59
-    },
-    "shaking_areas": [
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      }
-    ],
-    "max_intensity": "2級"
   },
   {
     "id": "115079",
