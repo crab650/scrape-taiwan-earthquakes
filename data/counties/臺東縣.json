@@ -1,7 +1,18 @@
 {
   "county": "臺東縣",
-  "updated_at": "2026-12-06 21:35:14",
+  "updated_at": "2026-12-06 22:35:16",
   "earthquakes": [
+    {
+      "id": "S20261206213053",
+      "type": "小區域",
+      "origin_time": "2026-12-06T21:30:53+08:00",
+      "magnitude": 3.7,
+      "depth": 13.2,
+      "epicenter": "臺東縣政府東北東方  50.1  公里 (位於臺灣東南部海域)",
+      "local_intensity": "2級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026120621305337_H.png"
+    },
     {
       "id": "115081",
       "type": "顯著有感",
@@ -540,17 +551,6 @@
       "local_intensity": "2級",
       "max_intensity": "2級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202607/2026072304570944_H.png"
-    },
-    {
-      "id": "S20260718040914",
-      "type": "小區域",
-      "origin_time": "2026-07-18T04:09:14+08:00",
-      "magnitude": 4.1,
-      "depth": 23.8,
-      "epicenter": "花蓮縣政府南南東方  15.2  公里 (位於花蓮縣近海)",
-      "local_intensity": "1級",
-      "max_intensity": "2級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202607/2026071804091441_H.png"
     }
   ]
 }

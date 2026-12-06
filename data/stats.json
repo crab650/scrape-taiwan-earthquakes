@@ -1,8 +1,8 @@
 {
   "2026": {
     "Significant": 50,
-    "Local": 105,
-    "Total": 155,
+    "Local": 106,
+    "Total": 156,
     "Counties": {
       "雲林縣": {
         "Significant": 37,
@@ -56,8 +56,8 @@
       },
       "臺東縣": {
         "Significant": 30,
-        "Local": 29,
-        "Total": 59
+        "Local": 30,
+        "Total": 60
       },
       "桃園市": {
         "Significant": 19,
@@ -66,8 +66,8 @@
       },
       "花蓮縣": {
         "Significant": 44,
-        "Local": 70,
-        "Total": 114
+        "Local": 71,
+        "Total": 115
       },
       "南投縣": {
         "Significant": 43,
