@@ -1,5 +1,53 @@
 [
   {
+    "id": "S20261207104534",
+    "type": "小區域",
+    "report_content": "12/07-10:45花蓮縣卓溪鄉發生規模3.8有感地震，最大震度花蓮縣富里、臺東縣海端、南投縣玉山2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026120710453438_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026120710453438",
+    "origin_time": "2026-12-07T10:45:34+08:00",
+    "depth": 16.4,
+    "magnitude": 3.8,
+    "epicenter": {
+      "location": "花蓮縣政府南南西方  88.7  公里 (位於花蓮縣卓溪鄉)",
+      "latitude": 23.27,
+      "longitude": 121.24
+    },
+    "shaking_areas": [
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "花蓮縣地區"
+      },
+      {
+        "area_name": "臺東縣",
+        "intensity": "2級",
+        "area_desc": "臺東縣地區"
+      },
+      {
+        "area_name": "南投縣",
+        "intensity": "2級",
+        "area_desc": "南投縣地區"
+      },
+      {
+        "area_name": "花蓮縣、臺東縣、南投縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "嘉義縣",
+        "intensity": "1級",
+        "area_desc": "嘉義縣地區"
+      },
+      {
+        "area_name": "嘉義縣",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261206213053",
     "type": "小區域",
     "report_content": "12/06-21:30臺灣東南部海域發生規模3.7有感地震，最大震度臺東縣東河2級。",
@@ -847,49 +895,6 @@
       }
     ],
     "max_intensity": "3級"
-  },
-  {
-    "id": "S20261115180341",
-    "type": "小區域",
-    "report_content": "11/15-18:03花蓮縣卓溪鄉發生規模3.5有感地震，最大震度花蓮縣萬榮2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026111518034135_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026111518034135",
-    "origin_time": "2026-11-15T18:03:41+08:00",
-    "depth": 12.3,
-    "magnitude": 3.5,
-    "epicenter": {
-      "location": "花蓮縣政府南南西方  67.5  公里 (位於花蓮縣卓溪鄉)",
-      "latitude": 23.46,
-      "longitude": 121.29
-    },
-    "shaking_areas": [
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      },
-      {
-        "area_name": "臺東縣",
-        "intensity": "1級",
-        "area_desc": "臺東縣地區"
-      },
-      {
-        "area_name": "南投縣",
-        "intensity": "1級",
-        "area_desc": "南投縣地區"
-      },
-      {
-        "area_name": "臺東縣、南投縣",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
   },
   {
     "id": "115079",
