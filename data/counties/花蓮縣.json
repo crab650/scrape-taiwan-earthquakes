@@ -1,7 +1,18 @@
 {
   "county": "花蓮縣",
-  "updated_at": "2026-12-11 06:35:15",
+  "updated_at": "2026-12-11 07:35:15",
   "earthquakes": [
+    {
+      "id": "S20261211065948",
+      "type": "小區域",
+      "origin_time": "2026-12-11T06:59:48+08:00",
+      "magnitude": 3.8,
+      "depth": 11.8,
+      "epicenter": "花蓮縣政府南南西方  66.7  公里 (位於花蓮縣卓溪鄉)",
+      "local_intensity": "2級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121106594838_H.png"
+    },
     {
       "id": "S20261207104534",
       "type": "小區域",
@@ -540,17 +551,6 @@
       "local_intensity": "1級",
       "max_intensity": "4級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026092205161342064_H.png"
-    },
-    {
-      "id": "S20260919041407",
-      "type": "小區域",
-      "origin_time": "2026-09-19T04:14:07+08:00",
-      "magnitude": 3.7,
-      "depth": 24.3,
-      "epicenter": "花蓮縣政府南方  3.2  公里 (位於花蓮縣近海)",
-      "local_intensity": "2級",
-      "max_intensity": "2級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026091904140737_H.png"
     }
   ]
 }
