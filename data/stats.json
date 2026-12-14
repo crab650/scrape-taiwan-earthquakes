@@ -1,8 +1,8 @@
 {
   "2026": {
     "Significant": 50,
-    "Local": 108,
-    "Total": 158,
+    "Local": 109,
+    "Total": 159,
     "Counties": {
       "雲林縣": {
         "Significant": 37,
@@ -11,8 +11,8 @@
       },
       "彰化縣": {
         "Significant": 37,
-        "Local": 18,
-        "Total": 55
+        "Local": 19,
+        "Total": 56
       },
       "新竹縣": {
         "Significant": 21,
@@ -26,8 +26,8 @@
       },
       "宜蘭縣": {
         "Significant": 29,
-        "Local": 42,
-        "Total": 71
+        "Local": 43,
+        "Total": 72
       },
       "苗栗縣": {
         "Significant": 20,
@@ -46,8 +46,8 @@
       },
       "臺中市": {
         "Significant": 39,
-        "Local": 25,
-        "Total": 64
+        "Local": 26,
+        "Total": 65
       },
       "嘉義縣": {
         "Significant": 35,
@@ -56,8 +56,8 @@
       },
       "臺東縣": {
         "Significant": 30,
-        "Local": 32,
-        "Total": 62
+        "Local": 33,
+        "Total": 63
       },
       "桃園市": {
         "Significant": 19,
@@ -66,13 +66,13 @@
       },
       "花蓮縣": {
         "Significant": 44,
-        "Local": 73,
-        "Total": 117
+        "Local": 74,
+        "Total": 118
       },
       "南投縣": {
         "Significant": 43,
-        "Local": 48,
-        "Total": 91
+        "Local": 49,
+        "Total": 92
       },
       "屏東縣": {
         "Significant": 16,

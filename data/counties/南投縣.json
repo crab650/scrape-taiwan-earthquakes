@@ -1,7 +1,18 @@
 {
   "county": "南投縣",
-  "updated_at": "2026-12-14 08:35:14",
+  "updated_at": "2026-12-14 09:35:14",
   "earthquakes": [
+    {
+      "id": "S20261214092351",
+      "type": "小區域",
+      "origin_time": "2026-12-14T09:23:51+08:00",
+      "magnitude": 4.1,
+      "depth": 36.4,
+      "epicenter": "花蓮縣政府南南東方  29.1  公里 (位於臺灣東部海域)",
+      "local_intensity": "1級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121409235141_H.png"
+    },
     {
       "id": "S20261211065948",
       "type": "小區域",
@@ -540,17 +551,6 @@
       "local_intensity": "2級",
       "max_intensity": "3級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202608/2026082211401551056_H.png"
-    },
-    {
-      "id": "S20260820033208",
-      "type": "小區域",
-      "origin_time": "2026-08-20T03:32:08+08:00",
-      "magnitude": 4.2,
-      "depth": 24.7,
-      "epicenter": "花蓮縣政府東北東方  36.1  公里 (位於臺灣東部海域)",
-      "local_intensity": "1級",
-      "max_intensity": "1級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202608/2026082003320842_H.png"
     }
   ]
 }

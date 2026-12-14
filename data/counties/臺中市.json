@@ -1,7 +1,18 @@
 {
   "county": "臺中市",
-  "updated_at": "2026-12-14 08:35:14",
+  "updated_at": "2026-12-14 09:35:14",
   "earthquakes": [
+    {
+      "id": "S20261214092351",
+      "type": "小區域",
+      "origin_time": "2026-12-14T09:23:51+08:00",
+      "magnitude": 4.1,
+      "depth": 36.4,
+      "epicenter": "花蓮縣政府南南東方  29.1  公里 (位於臺灣東部海域)",
+      "local_intensity": "1級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121409235141_H.png"
+    },
     {
       "id": "S20261203021600",
       "type": "小區域",
@@ -540,17 +551,6 @@
       "local_intensity": "1級",
       "max_intensity": "2級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202606/2026061123574039_H.png"
-    },
-    {
-      "id": "S20260608011344",
-      "type": "小區域",
-      "origin_time": "2026-06-08T01:13:44+08:00",
-      "magnitude": 4.2,
-      "depth": 24.2,
-      "epicenter": "花蓮縣政府東南東方  16.8  公里 (位於臺灣東部海域)",
-      "local_intensity": "1級",
-      "max_intensity": "3級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202606/2026060801134442_H.png"
     }
   ]
 }

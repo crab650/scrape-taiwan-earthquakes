@@ -1,5 +1,63 @@
 [
   {
+    "id": "S20261214092351",
+    "type": "小區域",
+    "report_content": "12/14-09:23臺灣東部海域發生規模4.1有感地震，最大震度花蓮縣水璉2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121409235141_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026121409235141",
+    "origin_time": "2026-12-14T09:23:51+08:00",
+    "depth": 36.4,
+    "magnitude": 4.1,
+    "epicenter": {
+      "location": "花蓮縣政府南南東方  29.1  公里 (位於臺灣東部海域)",
+      "latitude": 23.74,
+      "longitude": 121.7
+    },
+    "shaking_areas": [
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "花蓮縣地區"
+      },
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "南投縣",
+        "intensity": "1級",
+        "area_desc": "南投縣地區"
+      },
+      {
+        "area_name": "臺中市",
+        "intensity": "1級",
+        "area_desc": "臺中市地區"
+      },
+      {
+        "area_name": "宜蘭縣",
+        "intensity": "1級",
+        "area_desc": "宜蘭縣地區"
+      },
+      {
+        "area_name": "臺東縣",
+        "intensity": "1級",
+        "area_desc": "臺東縣地區"
+      },
+      {
+        "area_name": "彰化縣",
+        "intensity": "1級",
+        "area_desc": "彰化縣地區"
+      },
+      {
+        "area_name": "南投縣、臺中市、宜蘭縣、臺東縣、彰化縣",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261211065948",
     "type": "小區域",
     "report_content": "12/11-06:59花蓮縣卓溪鄉發生規模3.8有感地震，最大震度花蓮縣萬榮、南投縣玉山、臺東縣利稻2級。",
@@ -799,59 +857,6 @@
       }
     ],
     "max_intensity": "2級"
-  },
-  {
-    "id": "S20261117164605",
-    "type": "小區域",
-    "report_content": "11/17-16:46臺東縣近海發生規模4.0有感地震，最大震度臺東縣長濱3級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026111716460540_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026111716460540",
-    "origin_time": "2026-11-17T16:46:05+08:00",
-    "depth": 33.7,
-    "magnitude": 4.0,
-    "epicenter": {
-      "location": "臺東縣政府北北東方  81.8  公里 (位於臺東縣近海)",
-      "latitude": 23.41,
-      "longitude": 121.52
-    },
-    "shaking_areas": [
-      {
-        "area_name": "臺東縣",
-        "intensity": "3級",
-        "area_desc": "臺東縣地區"
-      },
-      {
-        "area_name": "臺東縣",
-        "intensity": "3級",
-        "area_desc": "最大震度3級地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      },
-      {
-        "area_name": "南投縣",
-        "intensity": "1級",
-        "area_desc": "南投縣地區"
-      },
-      {
-        "area_name": "彰化縣",
-        "intensity": "1級",
-        "area_desc": "彰化縣地區"
-      },
-      {
-        "area_name": "南投縣、彰化縣",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "3級"
   },
   {
     "id": "115080",
