@@ -1,5 +1,38 @@
 [
   {
+    "id": "S20261217170933",
+    "type": "小區域",
+    "report_content": "12/17-17:09花蓮縣秀林鄉發生規模3.4有感地震，最大震度花蓮縣銅門、南投縣奧萬大2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026121717093334_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026121717093334",
+    "origin_time": "2026-12-17T17:09:33+08:00",
+    "depth": 18.5,
+    "magnitude": 3.4,
+    "epicenter": {
+      "location": "花蓮縣政府西南西方  16.7  公里 (位於花蓮縣秀林鄉)",
+      "latitude": 23.94,
+      "longitude": 121.47
+    },
+    "shaking_areas": [
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "花蓮縣地區"
+      },
+      {
+        "area_name": "南投縣",
+        "intensity": "2級",
+        "area_desc": "南投縣地區"
+      },
+      {
+        "area_name": "花蓮縣、南投縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261214092351",
     "type": "小區域",
     "report_content": "12/14-09:23臺灣東部海域發生規模4.1有感地震，最大震度花蓮縣水璉2級。",
@@ -821,39 +854,6 @@
         "area_name": "雲林縣",
         "intensity": "1級",
         "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
-  },
-  {
-    "id": "S20261117222850",
-    "type": "小區域",
-    "report_content": "11/17-22:28臺東縣近海發生規模3.8有感地震，最大震度花蓮縣石梯坪、臺東縣長濱2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026111722285038_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026111722285038",
-    "origin_time": "2026-11-17T22:28:50+08:00",
-    "depth": 34.0,
-    "magnitude": 3.8,
-    "epicenter": {
-      "location": "臺東縣政府北北東方  81.7  公里 (位於臺東縣近海)",
-      "latitude": 23.41,
-      "longitude": 121.51
-    },
-    "shaking_areas": [
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "臺東縣",
-        "intensity": "2級",
-        "area_desc": "臺東縣地區"
-      },
-      {
-        "area_name": "花蓮縣、臺東縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
       }
     ],
     "max_intensity": "2級"
