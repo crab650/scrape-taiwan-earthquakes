@@ -26,7 +26,7 @@ The tracker is designed for automated data version control using **GitHub and Py
 
 <!-- EARTHQUAKE_START -->
 
-**⏰ Last Updated (Taipei Time)**: `2026-12-18 22:35:16`
+**⏰ Last Updated (Taipei Time)**: `2026-12-18 23:35:16`
 
 ### 🚨 Latest Earthquake Report
 - **Report ID**: S20261217170933
