@@ -1,5 +1,43 @@
 [
   {
+    "id": "S20261220164421",
+    "type": "小區域",
+    "report_content": "12/20-16:44臺灣東部海域發生規模3.7有感地震，最大震度新北市三貂角2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026122016442137_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026122016442137",
+    "origin_time": "2026-12-20T16:44:21+08:00",
+    "depth": 10.1,
+    "magnitude": 3.7,
+    "epicenter": {
+      "location": "宜蘭縣政府東北東方  29.9  公里 (位於臺灣東部海域)",
+      "latitude": 24.86,
+      "longitude": 122.02
+    },
+    "shaking_areas": [
+      {
+        "area_name": "新北市",
+        "intensity": "2級",
+        "area_desc": "新北市地區"
+      },
+      {
+        "area_name": "新北市",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "宜蘭縣",
+        "intensity": "1級",
+        "area_desc": "宜蘭縣地區"
+      },
+      {
+        "area_name": "宜蘭縣",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261217170933",
     "type": "小區域",
     "report_content": "12/17-17:09花蓮縣秀林鄉發生規模3.4有感地震，最大震度花蓮縣銅門、南投縣奧萬大2級。",
@@ -814,49 +852,6 @@
       }
     ],
     "max_intensity": "3級"
-  },
-  {
-    "id": "S20261118102752",
-    "type": "小區域",
-    "report_content": "11/18-10:27臺南市東山區發生規模3.5有感地震，最大震度臺南市白河、嘉義縣義竹2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026111810275235_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026111810275235",
-    "origin_time": "2026-11-18T10:27:52+08:00",
-    "depth": 12.6,
-    "magnitude": 3.5,
-    "epicenter": {
-      "location": "臺南市政府東北方  38.2  公里 (位於臺南市東山區)",
-      "latitude": 23.28,
-      "longitude": 120.38
-    },
-    "shaking_areas": [
-      {
-        "area_name": "臺南市",
-        "intensity": "2級",
-        "area_desc": "臺南市地區"
-      },
-      {
-        "area_name": "嘉義縣",
-        "intensity": "2級",
-        "area_desc": "嘉義縣地區"
-      },
-      {
-        "area_name": "臺南市、嘉義縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      },
-      {
-        "area_name": "雲林縣",
-        "intensity": "1級",
-        "area_desc": "雲林縣地區"
-      },
-      {
-        "area_name": "雲林縣",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
   },
   {
     "id": "115080",

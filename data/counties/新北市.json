@@ -1,7 +1,18 @@
 {
   "county": "新北市",
-  "updated_at": "2026-12-20 16:35:14",
+  "updated_at": "2026-12-20 17:35:14",
   "earthquakes": [
+    {
+      "id": "S20261220164421",
+      "type": "小區域",
+      "origin_time": "2026-12-20T16:44:21+08:00",
+      "magnitude": 3.7,
+      "depth": 10.1,
+      "epicenter": "宜蘭縣政府東北東方  29.9  公里 (位於臺灣東部海域)",
+      "local_intensity": "2級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026122016442137_H.png"
+    },
     {
       "id": "S20261202200337",
       "type": "小區域",
