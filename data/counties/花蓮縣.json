@@ -1,7 +1,29 @@
 {
   "county": "花蓮縣",
-  "updated_at": "2026-12-21 16:35:16",
+  "updated_at": "2026-12-21 17:35:16",
   "earthquakes": [
+    {
+      "id": "115083",
+      "type": "顯著有感",
+      "origin_time": "2026-12-21T17:23:37+08:00",
+      "magnitude": 4.1,
+      "depth": 14.9,
+      "epicenter": "花蓮縣政府北北東方  33.1  公里 (位於花蓮縣近海)",
+      "local_intensity": "3級",
+      "max_intensity": "4級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026122117233741083_H.png"
+    },
+    {
+      "id": "S20261221172252",
+      "type": "小區域",
+      "origin_time": "2026-12-21T17:22:52+08:00",
+      "magnitude": 3.6,
+      "depth": 14.9,
+      "epicenter": "花蓮縣政府北北東方  32.1  公里 (位於花蓮縣近海)",
+      "local_intensity": "3級",
+      "max_intensity": "3級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026122117225236_H.png"
+    },
     {
       "id": "S20261217170933",
       "type": "小區域",
@@ -529,28 +551,6 @@
       "local_intensity": "2級",
       "max_intensity": "2級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026092715330244065_H.png"
-    },
-    {
-      "id": "S20260927141627",
-      "type": "小區域",
-      "origin_time": "2026-09-27T14:16:27+08:00",
-      "magnitude": 3.5,
-      "depth": 11.8,
-      "epicenter": "宜蘭縣政府南南東方  41.4  公里 (位於宜蘭縣近海)",
-      "local_intensity": "3級",
-      "max_intensity": "3級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026092714162735_H.png"
-    },
-    {
-      "id": "S20260924015512",
-      "type": "小區域",
-      "origin_time": "2026-09-24T01:55:12+08:00",
-      "magnitude": 3.3,
-      "depth": 18.6,
-      "epicenter": "花蓮縣政府西南西方  17.5  公里 (位於花蓮縣秀林鄉)",
-      "local_intensity": "2級",
-      "max_intensity": "2級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026092401551233_H.png"
     }
   ]
 }
