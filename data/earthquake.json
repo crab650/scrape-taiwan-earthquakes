@@ -1,5 +1,33 @@
 [
   {
+    "id": "S20261225021351",
+    "type": "小區域",
+    "report_content": "12/25-02:13臺東縣近海發生規模3.7有感地震，最大震度臺東縣成功2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026122502135137_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026122502135137",
+    "origin_time": "2026-12-25T02:13:51+08:00",
+    "depth": 22.5,
+    "magnitude": 3.7,
+    "epicenter": {
+      "location": "臺東縣政府東北方  24.8  公里 (位於臺東縣近海)",
+      "latitude": 22.91,
+      "longitude": 121.32
+    },
+    "shaking_areas": [
+      {
+        "area_name": "臺東縣",
+        "intensity": "2級",
+        "area_desc": "臺東縣地區"
+      },
+      {
+        "area_name": "臺東縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261221185753",
     "type": "小區域",
     "report_content": "12/21-18:57臺灣東南部海域發生規模4.3有感地震，最大震度臺東縣綠島2級。",
@@ -842,34 +870,6 @@
       }
     ],
     "max_intensity": "2級"
-  },
-  {
-    "id": "S20261124161135",
-    "type": "小區域",
-    "report_content": "11/24-16:11臺南市安南區發生規模3.1有感地震，最大震度臺南市1級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026112416113531_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026112416113531",
-    "origin_time": "2026-11-24T16:11:35+08:00",
-    "depth": 14.7,
-    "magnitude": 3.1,
-    "epicenter": {
-      "location": "臺南市政府西北西方  6.4  公里 (位於臺南市安南區)",
-      "latitude": 23.01,
-      "longitude": 120.12
-    },
-    "shaking_areas": [
-      {
-        "area_name": "臺南市",
-        "intensity": "1級",
-        "area_desc": "臺南市地區"
-      },
-      {
-        "area_name": "臺南市",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "1級"
   },
   {
     "id": "115080",
