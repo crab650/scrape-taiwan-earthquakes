@@ -38,6 +38,39 @@
     "max_intensity": "2級"
   },
   {
+    "id": "S20261228053203",
+    "type": "小區域",
+    "report_content": "12/28-05:32臺北市士林區發生規模3.1有感地震，最大震度臺北市陽明山、新北市萬里1級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026122805320331_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026122805320331",
+    "origin_time": "2026-12-28T05:32:03+08:00",
+    "depth": 1.5,
+    "magnitude": 3.1,
+    "epicenter": {
+      "location": "臺北市政府北方  15.0  公里 (位於臺北市士林區)",
+      "latitude": 25.17,
+      "longitude": 121.58
+    },
+    "shaking_areas": [
+      {
+        "area_name": "臺北市",
+        "intensity": "1級",
+        "area_desc": "臺北市地區"
+      },
+      {
+        "area_name": "新北市",
+        "intensity": "1級",
+        "area_desc": "新北市地區"
+      },
+      {
+        "area_name": "臺北市、新北市",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "1級"
+  },
+  {
     "id": "S20261227215610",
     "type": "小區域",
     "report_content": "12/27-21:56花蓮縣萬榮鄉發生規模3.5有感地震，最大震度花蓮縣西林3級。",
@@ -751,39 +784,6 @@
         "area_name": "新北市、臺北市、桃園市、新竹縣",
         "intensity": "1級",
         "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
-  },
-  {
-    "id": "S20261126172453",
-    "type": "小區域",
-    "report_content": "11/26-17:24花蓮縣秀林鄉發生規模3.1有感地震，最大震度花蓮縣和平、宜蘭縣南澳2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202611/2026112617245331_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026112617245331",
-    "origin_time": "2026-11-26T17:24:53+08:00",
-    "depth": 11.0,
-    "magnitude": 3.1,
-    "epicenter": {
-      "location": "花蓮縣政府北北東方  29.4  公里 (位於花蓮縣秀林鄉)",
-      "latitude": 24.25,
-      "longitude": 121.68
-    },
-    "shaking_areas": [
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "宜蘭縣",
-        "intensity": "2級",
-        "area_desc": "宜蘭縣地區"
-      },
-      {
-        "area_name": "花蓮縣、宜蘭縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
       }
     ],
     "max_intensity": "2級"

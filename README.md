@@ -26,7 +26,7 @@ The tracker is designed for automated data version control using **GitHub and Py
 
 <!-- EARTHQUAKE_START -->
 
-**⏰ Last Updated (Taipei Time)**: `2026-12-28 08:35:18`
+**⏰ Last Updated (Taipei Time)**: `2026-12-28 09:35:15`
 
 ### 🚨 Latest Earthquake Report
 - **Report ID**: S20261228060309
@@ -44,6 +44,7 @@ The tracker is designed for automated data version control using **GitHub and Py
 | Report ID | Origin Time | Epicenter Location | Mag | Depth (km) | Max Intensity | Type |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | S20261228060309 | 2026-12-28T06:03:09+08:00 | 花蓮縣政府西南方  31.0  公里 | 3.5 | 23.9 | **2級** | Local |
+| S20261228053203 | 2026-12-28T05:32:03+08:00 | 臺北市政府北方  15.0  公里 | 3.1 | 1.5 | **1級** | Local |
 | S20261227215610 | 2026-12-27T21:56:10+08:00 | 花蓮縣政府西南方  37.3  公里 | 3.5 | 14.6 | **3級** | Local |
 | S20261225021351 | 2026-12-25T02:13:51+08:00 | 臺東縣政府東北方  24.8  公里 | 3.7 | 22.5 | **2級** | Local |
 | S20261221185753 | 2026-12-21T18:57:53+08:00 | 臺東縣政府東方  62.3  公里 | 4.3 | 24.5 | **2級** | Local |
@@ -52,7 +53,6 @@ The tracker is designed for automated data version control using **GitHub and Py
 | S20261220164421 | 2026-12-20T16:44:21+08:00 | 宜蘭縣政府東北東方  29.9  公里 | 3.7 | 10.1 | **2級** | Local |
 | S20261217170933 | 2026-12-17T17:09:33+08:00 | 花蓮縣政府西南西方  16.7  公里 | 3.4 | 18.5 | **2級** | Local |
 | S20261214092351 | 2026-12-14T09:23:51+08:00 | 花蓮縣政府南南東方  29.1  公里 | 4.1 | 36.4 | **2級** | Local |
-| S20261211065948 | 2026-12-11T06:59:48+08:00 | 花蓮縣政府南南西方  66.7  公里 | 3.8 | 11.8 | **2級** | Local |
 
 <!-- EARTHQUAKE_END -->
 
@@ -65,7 +65,7 @@ The tracker is designed for automated data version control using **GitHub and Py
 ### 📈 Yearly General Statistics
 | Year | Significant | Local Area | Total |
 | :--- | :--- | :--- | :--- |
-| 2026 | 51 | 116 | 167 |
+| 2026 | 51 | 117 | 168 |
 
 ### 🏢 Yearly Felt Earthquakes by County (Intensity >= 1)
 | Year | County | Significant | Local Area | Total Felt |
@@ -79,13 +79,13 @@ The tracker is designed for automated data version control using **GitHub and Py
 | 2026 | 雲林縣 | 37 | 17 | 54 |
 | 2026 | 嘉義縣 | 35 | 19 | 54 |
 | 2026 | 臺南市 | 28 | 14 | 42 |
-| 2026 | 新北市 | 19 | 20 | 39 |
+| 2026 | 新北市 | 19 | 21 | 40 |
 | 2026 | 新竹縣 | 21 | 15 | 36 |
 | 2026 | 嘉義市 | 27 | 7 | 34 |
 | 2026 | 桃園市 | 19 | 12 | 31 |
 | 2026 | 高雄市 | 21 | 8 | 29 |
 | 2026 | 苗栗縣 | 20 | 8 | 28 |
-| 2026 | 臺北市 | 15 | 10 | 25 |
+| 2026 | 臺北市 | 15 | 11 | 26 |
 | 2026 | 屏東縣 | 16 | 5 | 21 |
 | 2026 | 新竹市 | 10 | 2 | 12 |
 | 2026 | 基隆市 | 8 | 0 | 8 |
