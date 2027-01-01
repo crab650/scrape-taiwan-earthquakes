@@ -108,13 +108,13 @@
   },
   "2027": {
     "Significant": 0,
-    "Local": 1,
-    "Total": 1,
+    "Local": 2,
+    "Total": 2,
     "Counties": {
       "雲林縣": {
         "Significant": 0,
-        "Local": 1,
-        "Total": 1
+        "Local": 2,
+        "Total": 2
       },
       "嘉義市": {
         "Significant": 0,
@@ -123,10 +123,60 @@
       },
       "嘉義縣": {
         "Significant": 0,
+        "Local": 2,
+        "Total": 2
+      },
+      "臺南市": {
+        "Significant": 0,
+        "Local": 2,
+        "Total": 2
+      },
+      "南投縣": {
+        "Significant": 0,
         "Local": 1,
         "Total": 1
       },
-      "臺南市": {
+      "宜蘭縣": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "臺東縣": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "臺中市": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "彰化縣": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "臺北市": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "新竹縣": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "新北市": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "桃園市": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "花蓮縣": {
         "Significant": 0,
         "Local": 1,
         "Total": 1

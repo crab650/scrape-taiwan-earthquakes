@@ -1,5 +1,98 @@
 [
   {
+    "id": "S20270102044931",
+    "type": "小區域",
+    "report_content": "01/02-04:49臺灣東部海域發生規模4.9有感地震，最大震度花蓮縣鹽寮、雲林縣斗六市2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010204493149_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2027010204493149",
+    "origin_time": "2027-01-02T04:49:31+08:00",
+    "depth": 47.1,
+    "magnitude": 4.9,
+    "epicenter": {
+      "location": "花蓮縣政府東北東方  90.7  公里 (位於臺灣東部海域)",
+      "latitude": 24.19,
+      "longitude": 122.49
+    },
+    "shaking_areas": [
+      {
+        "area_name": "花蓮縣",
+        "intensity": "2級",
+        "area_desc": "花蓮縣地區"
+      },
+      {
+        "area_name": "雲林縣",
+        "intensity": "2級",
+        "area_desc": "雲林縣地區"
+      },
+      {
+        "area_name": "花蓮縣、雲林縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "宜蘭縣",
+        "intensity": "1級",
+        "area_desc": "宜蘭縣地區"
+      },
+      {
+        "area_name": "新北市",
+        "intensity": "1級",
+        "area_desc": "新北市地區"
+      },
+      {
+        "area_name": "南投縣",
+        "intensity": "1級",
+        "area_desc": "南投縣地區"
+      },
+      {
+        "area_name": "臺北市",
+        "intensity": "1級",
+        "area_desc": "臺北市地區"
+      },
+      {
+        "area_name": "臺東縣",
+        "intensity": "1級",
+        "area_desc": "臺東縣地區"
+      },
+      {
+        "area_name": "新竹縣",
+        "intensity": "1級",
+        "area_desc": "新竹縣地區"
+      },
+      {
+        "area_name": "臺中市",
+        "intensity": "1級",
+        "area_desc": "臺中市地區"
+      },
+      {
+        "area_name": "彰化縣",
+        "intensity": "1級",
+        "area_desc": "彰化縣地區"
+      },
+      {
+        "area_name": "嘉義縣",
+        "intensity": "1級",
+        "area_desc": "嘉義縣地區"
+      },
+      {
+        "area_name": "臺南市",
+        "intensity": "1級",
+        "area_desc": "臺南市地區"
+      },
+      {
+        "area_name": "桃園市",
+        "intensity": "1級",
+        "area_desc": "桃園市地區"
+      },
+      {
+        "area_name": "宜蘭縣、新北市、南投縣、臺北市、臺東縣、新竹縣、臺中市、彰化縣、嘉義縣、臺南市、桃園市",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20270101210917",
     "type": "小區域",
     "report_content": "01/01-21:09嘉義市西區發生規模3.3有感地震，最大震度嘉義市、臺南市白河、嘉義縣太保市2級。",
@@ -704,44 +797,6 @@
       },
       {
         "area_name": "嘉義縣",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
-  },
-  {
-    "id": "S20261206213053",
-    "type": "小區域",
-    "report_content": "12/06-21:30臺灣東南部海域發生規模3.7有感地震，最大震度臺東縣東河2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026120621305337_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026120621305337",
-    "origin_time": "2026-12-06T21:30:53+08:00",
-    "depth": 13.2,
-    "magnitude": 3.7,
-    "epicenter": {
-      "location": "臺東縣政府東北東方  50.1  公里 (位於臺灣東南部海域)",
-      "latitude": 22.86,
-      "longitude": 121.63
-    },
-    "shaking_areas": [
-      {
-        "area_name": "臺東縣",
-        "intensity": "2級",
-        "area_desc": "臺東縣地區"
-      },
-      {
-        "area_name": "臺東縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "1級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "花蓮縣",
         "intensity": "1級",
         "area_desc": "最大震度1級地區"
       }

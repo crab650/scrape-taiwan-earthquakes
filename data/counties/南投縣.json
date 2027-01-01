@@ -1,7 +1,18 @@
 {
   "county": "南投縣",
-  "updated_at": "2027-01-02 04:35:17",
+  "updated_at": "2027-01-02 05:35:15",
   "earthquakes": [
+    {
+      "id": "S20270102044931",
+      "type": "小區域",
+      "origin_time": "2027-01-02T04:49:31+08:00",
+      "magnitude": 4.9,
+      "depth": 47.1,
+      "epicenter": "花蓮縣政府東北東方  90.7  公里 (位於臺灣東部海域)",
+      "local_intensity": "1級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010204493149_H.png"
+    },
     {
       "id": "S20261231193552",
       "type": "小區域",
@@ -540,17 +551,6 @@
       "local_intensity": "1級",
       "max_intensity": "2級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026090906325048_H.png"
-    },
-    {
-      "id": "S20260907155537",
-      "type": "小區域",
-      "origin_time": "2026-09-07T15:55:37+08:00",
-      "magnitude": 4.2,
-      "depth": 55.9,
-      "epicenter": "宜蘭縣政府西南方  18.6  公里 (位於宜蘭縣大同鄉)",
-      "local_intensity": "2級",
-      "max_intensity": "2級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202609/2026090715553742_H.png"
     }
   ]
 }
