@@ -105,5 +105,32 @@
         "Total": 8
       }
     }
+  },
+  "2027": {
+    "Significant": 0,
+    "Local": 1,
+    "Total": 1,
+    "Counties": {
+      "雲林縣": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "嘉義市": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "嘉義縣": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      },
+      "臺南市": {
+        "Significant": 0,
+        "Local": 1,
+        "Total": 1
+      }
+    }
   }
 }

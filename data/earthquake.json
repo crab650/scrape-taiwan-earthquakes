@@ -1,5 +1,53 @@
 [
   {
+    "id": "S20270101210917",
+    "type": "小區域",
+    "report_content": "01/01-21:09嘉義市西區發生規模3.3有感地震，最大震度嘉義市、臺南市白河、嘉義縣太保市2級。",
+    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010121091733_H.png",
+    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2027010121091733",
+    "origin_time": "2027-01-01T21:09:17+08:00",
+    "depth": 9.3,
+    "magnitude": 3.3,
+    "epicenter": {
+      "location": "嘉義市政府西南西方  3.4  公里 (位於嘉義市西區)",
+      "latitude": 23.47,
+      "longitude": 120.42
+    },
+    "shaking_areas": [
+      {
+        "area_name": "嘉義市",
+        "intensity": "2級",
+        "area_desc": "嘉義市地區"
+      },
+      {
+        "area_name": "臺南市",
+        "intensity": "2級",
+        "area_desc": "臺南市地區"
+      },
+      {
+        "area_name": "嘉義縣",
+        "intensity": "2級",
+        "area_desc": "嘉義縣地區"
+      },
+      {
+        "area_name": "嘉義市、臺南市、嘉義縣",
+        "intensity": "2級",
+        "area_desc": "最大震度2級地區"
+      },
+      {
+        "area_name": "雲林縣",
+        "intensity": "1級",
+        "area_desc": "雲林縣地區"
+      },
+      {
+        "area_name": "雲林縣",
+        "intensity": "1級",
+        "area_desc": "最大震度1級地區"
+      }
+    ],
+    "max_intensity": "2級"
+  },
+  {
     "id": "S20261231222807",
     "type": "小區域",
     "report_content": "12/31-22:28臺灣東南部海域發生規模4.3有感地震，最大震度臺東縣蘭嶼3級。",
@@ -694,44 +742,6 @@
       },
       {
         "area_name": "花蓮縣",
-        "intensity": "1級",
-        "area_desc": "最大震度1級地區"
-      }
-    ],
-    "max_intensity": "2級"
-  },
-  {
-    "id": "S20261204153406",
-    "type": "小區域",
-    "report_content": "12/04-15:34花蓮縣秀林鄉發生規模3.4有感地震，最大震度花蓮縣西林2級。",
-    "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202612/2026120415340634_H.png",
-    "web_link": "https://scweb.cwa.gov.tw/zh-tw/earthquake/details/2026120415340634",
-    "origin_time": "2026-12-04T15:34:06+08:00",
-    "depth": 17.0,
-    "magnitude": 3.4,
-    "epicenter": {
-      "location": "花蓮縣政府西南方  26.2  公里 (位於花蓮縣秀林鄉)",
-      "latitude": 23.83,
-      "longitude": 121.43
-    },
-    "shaking_areas": [
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "花蓮縣地區"
-      },
-      {
-        "area_name": "花蓮縣",
-        "intensity": "2級",
-        "area_desc": "最大震度2級地區"
-      },
-      {
-        "area_name": "南投縣",
-        "intensity": "1級",
-        "area_desc": "南投縣地區"
-      },
-      {
-        "area_name": "南投縣",
         "intensity": "1級",
         "area_desc": "最大震度1級地區"
       }

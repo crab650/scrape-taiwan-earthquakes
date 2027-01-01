@@ -1,7 +1,18 @@
 {
   "county": "嘉義市",
-  "updated_at": "2027-01-01 20:35:15",
+  "updated_at": "2027-01-01 21:35:15",
   "earthquakes": [
+    {
+      "id": "S20270101210917",
+      "type": "小區域",
+      "origin_time": "2027-01-01T21:09:17+08:00",
+      "magnitude": 3.3,
+      "depth": 9.3,
+      "epicenter": "嘉義市政府西南西方  3.4  公里 (位於嘉義市西區)",
+      "local_intensity": "2級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010121091733_H.png"
+    },
     {
       "id": "115081",
       "type": "顯著有感",
