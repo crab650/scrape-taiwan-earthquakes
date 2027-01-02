@@ -108,8 +108,8 @@
   },
   "2027": {
     "Significant": 0,
-    "Local": 2,
-    "Total": 2,
+    "Local": 3,
+    "Total": 3,
     "Counties": {
       "雲林縣": {
         "Significant": 0,
@@ -138,8 +138,8 @@
       },
       "宜蘭縣": {
         "Significant": 0,
-        "Local": 1,
-        "Total": 1
+        "Local": 2,
+        "Total": 2
       },
       "臺東縣": {
         "Significant": 0,
@@ -168,8 +168,8 @@
       },
       "新北市": {
         "Significant": 0,
-        "Local": 1,
-        "Total": 1
+        "Local": 2,
+        "Total": 2
       },
       "桃園市": {
         "Significant": 0,
@@ -178,8 +178,8 @@
       },
       "花蓮縣": {
         "Significant": 0,
-        "Local": 1,
-        "Total": 1
+        "Local": 2,
+        "Total": 2
       }
     }
   }

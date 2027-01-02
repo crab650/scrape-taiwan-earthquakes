@@ -1,7 +1,18 @@
 {
   "county": "宜蘭縣",
-  "updated_at": "2027-01-03 02:35:15",
+  "updated_at": "2027-01-03 03:35:16",
   "earthquakes": [
+    {
+      "id": "S20270103024535",
+      "type": "小區域",
+      "origin_time": "2027-01-03T02:45:35+08:00",
+      "magnitude": 3.5,
+      "depth": 5.0,
+      "epicenter": "宜蘭縣政府東北東方  20.2  公里 (位於臺灣東部海域)",
+      "local_intensity": "2級",
+      "max_intensity": "2級",
+      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010302453535_H.png"
+    },
     {
       "id": "S20270102044931",
       "type": "小區域",
@@ -540,17 +551,6 @@
       "local_intensity": "3級",
       "max_intensity": "3級",
       "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202607/2026072620361756051_H.png"
-    },
-    {
-      "id": "S20260725020453",
-      "type": "小區域",
-      "origin_time": "2026-07-25T02:04:53+08:00",
-      "magnitude": 4.0,
-      "depth": 19.6,
-      "epicenter": "宜蘭縣政府南南東方  43.0  公里 (位於臺灣東部海域)",
-      "local_intensity": "3級",
-      "max_intensity": "3級",
-      "report_image": "https://scweb.cwa.gov.tw/webdata/OLDEQ/202607/2026072502045340_H.png"
     }
   ]
 }

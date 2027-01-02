@@ -26,23 +26,24 @@ The tracker is designed for automated data version control using **GitHub and Py
 
 <!-- EARTHQUAKE_START -->
 
-**⏰ Last Updated (Taipei Time)**: `2027-01-03 02:35:15`
+**⏰ Last Updated (Taipei Time)**: `2027-01-03 03:35:16`
 
 ### 🚨 Latest Earthquake Report
-- **Report ID**: S20270102044931
-- **Origin Time**: `2027-01-02T04:49:31+08:00`
-- **Magnitude**: `4.9`
-- **Focal Depth**: `47.1 km`
-- **Epicenter**: 花蓮縣政府東北東方  90.7  公里 (位於臺灣東部海域)
+- **Report ID**: S20270103024535
+- **Origin Time**: `2027-01-03T02:45:35+08:00`
+- **Magnitude**: `3.5`
+- **Focal Depth**: `5.0 km`
+- **Epicenter**: 宜蘭縣政府東北東方  20.2  公里 (位於臺灣東部海域)
 - **Max Intensity**: **2級**
-- **Report Content**: 01/02-04:49臺灣東部海域發生規模4.9有感地震，最大震度花蓮縣鹽寮、雲林縣斗六市2級。
+- **Report Content**: 01/03-02:45臺灣東部海域發生規模3.5有感地震，最大震度宜蘭縣頭城2級。
 
-![Earthquake Report Map](https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010204493149_H.png)
+![Earthquake Report Map](https://scweb.cwa.gov.tw/webdata/OLDEQ/202701/2027010302453535_H.png)
 
 
 ### 🗺️ Recent 10 Earthquake Records
 | Report ID | Origin Time | Epicenter Location | Mag | Depth (km) | Max Intensity | Type |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| S20270103024535 | 2027-01-03T02:45:35+08:00 | 宜蘭縣政府東北東方  20.2  公里 | 3.5 | 5.0 | **2級** | Local |
 | S20270102044931 | 2027-01-02T04:49:31+08:00 | 花蓮縣政府東北東方  90.7  公里 | 4.9 | 47.1 | **2級** | Local |
 | S20270101210917 | 2027-01-01T21:09:17+08:00 | 嘉義市政府西南西方  3.4  公里 | 3.3 | 9.3 | **2級** | Local |
 | S20261231222807 | 2026-12-31T22:28:07+08:00 | 臺東縣政府南南東方  69.5  公里 | 4.3 | 22.8 | **3級** | Local |
@@ -52,7 +53,6 @@ The tracker is designed for automated data version control using **GitHub and Py
 | S20261228060309 | 2026-12-28T06:03:09+08:00 | 花蓮縣政府西南方  31.0  公里 | 3.5 | 23.9 | **2級** | Local |
 | S20261228053203 | 2026-12-28T05:32:03+08:00 | 臺北市政府北方  15.0  公里 | 3.1 | 1.5 | **1級** | Local |
 | S20261227215610 | 2026-12-27T21:56:10+08:00 | 花蓮縣政府西南方  37.3  公里 | 3.5 | 14.6 | **3級** | Local |
-| S20261225021351 | 2026-12-25T02:13:51+08:00 | 臺東縣政府東北方  24.8  公里 | 3.7 | 22.5 | **2級** | Local |
 
 <!-- EARTHQUAKE_END -->
 
@@ -65,24 +65,24 @@ The tracker is designed for automated data version control using **GitHub and Py
 ### 📈 Yearly General Statistics
 | Year | Significant | Local Area | Total |
 | :--- | :--- | :--- | :--- |
-| 2027 | 0 | 2 | 2 |
+| 2027 | 0 | 3 | 3 |
 | 2026 | 52 | 120 | 172 |
 
 ### 🏢 Yearly Felt Earthquakes by County (Intensity >= 1)
 | Year | County | Significant | Local Area | Total Felt |
 | :--- | :--- | :--- | :--- | :--- |
 | 2027 | 雲林縣 | 0 | 2 | 2 |
+| 2027 | 花蓮縣 | 0 | 2 | 2 |
 | 2027 | 臺南市 | 0 | 2 | 2 |
+| 2027 | 新北市 | 0 | 2 | 2 |
+| 2027 | 宜蘭縣 | 0 | 2 | 2 |
 | 2027 | 嘉義縣 | 0 | 2 | 2 |
-| 2027 | 花蓮縣 | 0 | 1 | 1 |
 | 2027 | 臺東縣 | 0 | 1 | 1 |
 | 2027 | 臺北市 | 0 | 1 | 1 |
 | 2027 | 臺中市 | 0 | 1 | 1 |
 | 2027 | 桃園市 | 0 | 1 | 1 |
 | 2027 | 新竹縣 | 0 | 1 | 1 |
-| 2027 | 新北市 | 0 | 1 | 1 |
 | 2027 | 彰化縣 | 0 | 1 | 1 |
-| 2027 | 宜蘭縣 | 0 | 1 | 1 |
 | 2027 | 嘉義市 | 0 | 1 | 1 |
 | 2027 | 南投縣 | 0 | 1 | 1 |
 | 2026 | 花蓮縣 | 46 | 81 | 127 |
